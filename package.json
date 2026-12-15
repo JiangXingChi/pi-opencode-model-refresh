@@ -1,0 +1,45 @@
+{
+  "name": "pi-opencode-model-refresh",
+  "version": "0.1.0",
+  "description": "pi extension that refreshes built-in opencode-go model names and catalog from OpenCode's live /models endpoint",
+  "type": "module",
+  "license": "MIT",
+  "author": "pandalinux",
+  "keywords": [
+    "pi",
+    "pi-package",
+    "pi-extension",
+    "opencode",
+    "opencode-go",
+    "models"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JiangXingChi/pi-opencode-model-refresh.git"
+  },
+  "homepage": "https://github.com/JiangXingChi/pi-opencode-model-refresh#readme",
+  "bugs": {
+    "url": "https://github.com/JiangXingChi/pi-opencode-model-refresh/issues"
+  },
+  "files": [
+    "src/opencode-go-live.ts",
+    "src/merge-models.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/opencode-go-live.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types src/selftest.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}

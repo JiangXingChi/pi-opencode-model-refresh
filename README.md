@@ -62,4 +62,4 @@ No runtime dependencies. Requires a recent pi (host-provided `@earendil-works/pi
 
 ## License
 
-MIT
+MIT + No Capture License (MITNC-1.1) — see [LICENSE](LICENSE).

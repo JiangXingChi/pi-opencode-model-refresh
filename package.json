@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "pi extension that refreshes built-in opencode-go model names and catalog from OpenCode's live /models endpoint",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "pandalinux",
   "keywords": [
     "pi",
